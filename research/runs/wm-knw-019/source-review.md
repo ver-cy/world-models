@@ -1,0 +1,20 @@
+# Source review and verification limits
+
+Codex reviewed selected primary-source content through the web retrieval tool during this run. This is a local research review, not independent verification. The recorded access instant is the research serialization time. No direct HTTP requests were attempted because the owner reports they are blocked in this sandbox. HTTP status, final redirect status and body hashes remain unmeasured. Zero measured HTTP 200 responses is not a failed-source count.
+
+The hierarchy, local operation contracts, retention choices and access rules are proposed design. Citations support the underlying distinctions; they do not imply that any external standard specifies this hierarchy or mandates every question. Standards describe their own scope. No latest-version, licensing or conformance certification is made.
+
+| Source | Retrieved evidence and use | Limit |
+| --- | --- | --- |
+| SRC-001 | [NASA-STD-7009B](https://standards.nasa.gov/sites/default/files/standards/NASA/B/1/NASA-STD-7009B-Final-3-5-2024.pdf), 2024-03-05. PDF text available, 88 pages. Selected sections 4.2.1, 4.2.3-4.2.7, 4.3 and contents reviewed for assumptions, use limits, verification, validation, uncertainty and sensitivity. | Agency practice is a scoped example. No universal mandate or domain-specific adequacy claim. |
+| SRC-002 | [MathML 3 Chapter 4](https://www.w3.org/TR/MathML3/chapter4.html). Selected 4.1.4-4.1.5 distinguishes meaning, symbols, functions and bound/free variables; exact semantics can need a community profile. | No general theorem-proving or semantic-equivalence guarantee. Selected older edition, not claimed latest. |
+| SRC-003 | [CellML 2.0 normative specification](https://www.cellml.org/cellml/2.0). Web text available. Selected variable/unit rules, imports, 3.8 mathematics, 3.9 encapsulation and 3.10 mapping reviewed. | Domain projection only; full conformance and the relation of the web text to later corrective editions require review. |
+| SRC-004 | [FMI 3.0.2](https://fmi-standard.org/docs/3.0.2/), 2024-11-27. Sections 1.2 and selected variables/glossary content separate interface types, solvers, simulators and model bindings. | A payload can combine code and a model; semantic ownership remains distinct. No payload tested or executed. |
+| SRC-005 | [SED-ML L1V5](https://sed-ml.org/documents/sed-ml-L1V5.pdf), 2024-01-03. PDF text available, 135 pages. Overview, technical contents and parameter discussion reviewed for model, simulation, task, change and output distinctions. | A description can help repeat an experiment but does not prove successful reproduction or independence of validation data. |
+| SRC-006 | [SBML L3V2 release page](https://sbml.org/documents/specifications/level-3/version-2/). Release 2 dated 2019-03-29 and package table inspected. | Normative specification link resolved to a repository page without usable core text. Admission is restricted to release/profile/package identification. No core semantics or conformance claim rests on this page. |
+| SRC-007 | [PROV-O](https://www.w3.org/TR/prov-o/), 2013-04-30. Sections 3.1-3.3 and revision relationship inspected. | Attribution and derivation are not truth, scientific validity or access authorization. |
+| SRC-008 | [RFC 3339](https://www.rfc-editor.org/rfc/rfc3339), July 2002. Retrieved page redirects to its RFC information page and includes text. Scope and sections 4-5 concern timestamp instants and offsets. Page notes RFC 9557 update. | Local timestamp profile is not a simulated-time coordinate system or a duration encoding. Update/errata assessment remains open. |
+
+Discovery-only BIPM publication and JCGM PDF URLs returned web-tool internal errors and were not admitted. No unviewed content from those attempts supports this result. The supplement's named medical-device standard was not admitted or claimed reviewed.
+
+Run `check_sources.py` outside the sandbox to obtain independent transport evidence. Its implementation matches WM-POL-017 with only the model identifier changed. Successful transport will not close substantive version, licensing, claim-support or specialist-profile holds by itself.

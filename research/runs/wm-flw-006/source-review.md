@@ -1,0 +1,20 @@
+# Source review for WM-FLW-006
+
+Reviewed on 2026-10-06 by Codex. This is source-grounded authoring, not independent verification. Seven admitted documents were accessible as browser-extracted full text; selected passages were read, not every page. SRC-001 was available only as an official indexed overview. No direct HTTP checks were attempted because the owner reports sandbox blocking. HTTP response statuses, redirects and byte hashes are unmeasured. Run check_sources.py outside the sandbox to measure those properties; HTTP success alone does not verify claims or current editions.
+
+| Source | Evidence read and admitted use | Limits |
+|---|---|---|
+| SRC-001 | [UNECE protocol overview](https://unece.org/environment-policypublic-participation/content-protocol): official indexed content describes facility/pollutant/location/medium indexing, point and diffuse sources, public access and confidentiality provisions. | Browser open returned 403. Admitted for these limited concepts only; no treaty article, current obligation, threshold or retention duration asserted. |
+| SRC-002 | [IPCC Chapter 1](https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/1_Volume1/V1_1_Ch1_Introduction.pdf): sections 1.1-1.2 on national inventory boundaries, time, gas-specific quantities, activity and factors, and alternative methods. | 2006 edition used as methodological evidence. Sector detail and later refinements not exhaustively reviewed. |
+| SRC-003 | [EPA AP-42 Introduction](https://www.epa.gov/system/files/documents/2024-01/introduction_2024.pdf): pages 1-2 on activity/factor/control basis and limits of source-specific inference. | PDF prints 9/2024 although its URL directory says 2024-01; metadata corrected before freeze. No factor values or permit limits imported. |
+| SRC-004 | [SSN/SOSA](https://www.w3.org/TR/vocab-ssn/): observation, observed property, feature, procedure, result, phenomenonTime and resultTime. | 2017 recommendation concepts only; no implemented mapping or latest-edition claim. |
+| SRC-005 | [IPCC Chapter 3](https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/1_Volume1/V1_3_Ch3_Uncertainties.pdf): definitions, uncertainty inputs and dependence/correlation passages. | No statistical implementation, numeric defaults or universal confidence level adopted. |
+| SRC-006 | [IPCC Chapter 6](https://www.ipcc-nggip.iges.or.jp/public/2006gl/pdf/1_Volume1/V1_6_Ch6_QA_QC.pdf): QA/QC definitions, review independence, documentation and verification comparison passages. | Inventory guidance does not require an issued assurance statement for every release assertion. Review scope remains explicit. |
+| SRC-007 | [Corporate Standard revised edition](https://ghgprotocol.org/sites/default/files/standards/ghg-protocol-revised.pdf): introduction, organizational consolidation and overlap passages. | 2004 text is historical. [Official landing page](https://ghgprotocol.org/corporate-standard) identifies subsequent amendments and Scope 2 guidance; those are not fully verified. No current conformance or offset validity claim. |
+| SRC-008 | [PROV-O](https://www.w3.org/TR/prov-o/): derivation, attribution and wasRevisionOf definitions. | Conceptual evidence links only. A provenance graph cannot certify scientific truth or reviewer authority. |
+
+Additional discovery only: UNECE guidance PDF URLs returned cache misses or 403 despite indexed snippets. EUR-Lex 166/2006 pages returned a robot challenge. Neither was admitted as a separate source or as evidence of currently applicable law. The source-verification hold remains open.
+
+The hierarchy, field groups, local record states, proposed functions, identity policy and service rules are design inferences from these sources and the repository contract. They are not quoted external schemas or claims that each source prescribes the proposed hierarchy.
+
+The source count is eight, with primary evidence from IPCC, EPA, UNECE, W3C/OGC and WRI/WBCSD. Primary status identifies authorship, not retrieval success or full verification. accessed_at records the research access time, including indexed access for SRC-001.

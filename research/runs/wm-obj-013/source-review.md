@@ -1,0 +1,16 @@
+# Source review
+
+Reviewed by Codex on 2026-10-07 using the web tool. Access dates record this review, not a successful direct HTTP measurement. Direct requests were not attempted under the owner-reported sandbox restriction. check_sources.py mirrors WM-POL-017 with only the model ID changed, ready for the coordinator. No response status has been measured locally.
+
+| Source | Reviewed support | Limits |
+| --- | --- | --- |
+| SRC-001 | [Regulation 2021/821](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32021R0821): official indexed excerpts support non-listed controls and Article 27 export records. | Both full-text open attempts timed out. Current annexes, consolidated law and detailed applicability were not verified. No technical control-list content admitted. |
+| SRC-002 | [21 CFR 1304.11](https://www.ecfr.gov/current/title-21/chapter-II/part-1304/section-1304.11): browser text paragraphs (a)-(e), inventory date, location, activity, batch and quantity. | Page displayed currency through 2026-10-05; eCFR is authoritative but unofficial. US scope only. Detailed exceptions and sector rules require profile review. |
+| SRC-003 | [IAEA Code of Conduct](https://gnssn.iaea.org/main/SchoolofDraftingRegulations/Documents%20Folder/2.%20Radiation%20Safety/English/Code%20of%20Conduct%20on%20the%20Safety%20and%20Security%20of%20Radioactive%20Sources.pdf): English paragraphs 8-17, responsibility, protected registers, loss-of-control information and confidentiality. | Selected extracted text, not full multilingual review. Nonbinding guidance; no technical source management instructions admitted. |
+| SRC-004 | [Disused-source guidance overview](https://nucleus.iaea.org/sites/ns/code-of-conduct-radioactive-sources/Pages/disused-sources-guidance.aspx): disused sources continue to need management; guidance is nonbinding. | Official overview only; full guidance not read. No assertion that disuse removes legal control. |
+| SRC-005 | [PROV-O](https://www.w3.org/TR/prov-o/): sections 3.1-3.3, entity/activity/agent, attribution, derivation and qualified relations. | Conceptual mapping only. Does not prove truth, identity, chain completeness or legal admissibility. |
+| SRC-006 | [Directive 2021/555](https://eur-lex.europa.eu/eli/dir/2021/555/oj/eng): selected Articles 1-4 and related recitals on identity, markings, registers, changes and authorized access. | Original act only; national transposition and current consolidated requirements unverified. Operational weapon details excluded. |
+
+All six sources are primary publications from four organizations when the EU institutions are counted as one source authority. Sources motivate a proposed information structure. Candidate fields, review operations, IDs, lifecycle rules and questions are modeling decisions, not claims that these publications prescribe this schema. Detailed legal requirements and retention periods are deliberately left to qualified profiles. The five-facet design also follows the repository contract, not an asserted external certification.
+
+Remaining source gate: coordinator HTTP/body check, version pin, qualified claim-level legal review, national implementation, source reuse rights and independent external research. Browser access alone closes none of those gates.
