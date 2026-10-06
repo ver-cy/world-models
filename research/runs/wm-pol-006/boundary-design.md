@@ -1,0 +1,9 @@
+# Boundary and legacy reconciliation
+
+WM-POL-006 is a coordination pattern, not a new universal case entity. The registry category-split-required flag is addressed by assigning crossing events to WM-POL-028 and migration statuses to WM-POL-029 while retaining only cross-domain profile bindings here. Incoming candidate EXTEND edges are treated as pattern specialization/alignment. No shared registry edge is edited or silently promoted. Exact neighbor versions remain an adoption hold.
+
+Legacy A16 and its unreviewed supplement are inputs, not evidence. Crossing and status objects move to external references; declarations and assessments keep independent masters. Goods-only movements defeat a mandatory traveler root. Pre-arrival and post-clearance processes defeat one-point-one-time identity. The WTO agreement separates release from final assessment, defeating a single customs outcome flag and fixed one-assessment cardinality.
+
+Reject automatic admission from visa or document validity, unconditional self-access, boolean-only carrier results, blanket owner grants, automatic enforcement handoffs, wildcard imports and inherited conformance labels. Keep unknown results, lawful restrictions, protection referrals, scoped authority and independent outcome references. Source excerpts support review questions rather than universal legal claims. No declaration filing, biometric matching, tariff calculation or legal decision operation is admitted.
+
+Pattern identity and revision are direct properties; physical properties are delegated. Recognition uses typed references and evidence. Capabilities are six proposed local operations with failure outputs. Context preserves jurisdiction, effective time, source, authority and uncertainty. Candidate object groups require later nested schemas and meaningful adoption fixtures.

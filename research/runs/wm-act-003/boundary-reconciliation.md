@@ -1,0 +1,13 @@
+# Boundary and legacy reconciliation
+
+WM-ACT-003, sequence 229, retains the registry name Process / Workflow. The registry's standalone-mm value describes the registry plane. The subject kind is aggregate: one logical process family groups definition editions and separately identified execution records. It does not require a single transactional root, shared access rights or common custodian.
+
+The K3 legacy specification is a migration input, not authority. Its definition/execution/improvement distinction survives in expanded form. Its wildcard imports, conformance label and one-to-one step-to-act relationship are not admitted. Run identity is distinct from a persistent case identity. Workflow state records observations about workflow progress; it cannot own the state of a separately mastered subject.
+
+The unreviewed supplement at card-supplements/world-k3-process-and-workflow.json was read as a lead. The owner-suggested WM slug did not match the legacy supplement filename. Its definition/run distinction was checked against BPMN and PROV-O; runtime-planning scope was qualified with CMMN; authorization assertions were qualified with NIST's operation-specific access concept. Its unconditional no-deletion instruction is replaced by policy-governed retention, correction and lawful disposal. Its permission to start real work is not carried into the proposed local functions. The named event-log standard was not independently reviewed and is excluded from admitted sources and conformance claims.
+
+The exact registry relationships are frozen in input-context.json. Outgoing act, method and policy references remain optional candidate alignments. A released edition pins a method edition when that method is adopted; existence of a method record is not required for all workflows. Incoming service, task and cross-cutting references remain incoming and do not create containment or reverse dependencies. No shared registry changes were made.
+
+Direct properties include purpose, trigger, release state and execution state. Recognition distinguishes definitions, runs, occurrences and projections. Capabilities are proposed record operations, separate from external workflow behavior, effects, authority and reversibility. Physical properties are not applicable to this abstract aggregate; evidence about physical acts belongs in referenced models.
+
+Acceptance work still needed: executable schemas; pinned neighbor bindings; duplicate initiation; parallel completion; empty scatter; missing guard data; late evidence; unknown retry outcomes; compensation failure; migration with pending work; lawful redaction; and lossy interchange. These are adoption gates, not assertions of tests already run.
