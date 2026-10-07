@@ -1,0 +1,11 @@
+# Boundary and supplement reconciliation
+
+Exactly WM-LIV-008, sequence 389. Registry ID vr.wm-liv-008. The registry has no legacy alias, existing specification or relation-ledger entries. The registry's standalone-mm value is a record-plane classification; entity is the proposed subject kind.
+
+The root is one persistent, curator-delimited non-human genetic-resource holding, commonly an accession. Physical lots, taxon/cultivar masters, repositories, permits, agreements, sequence datasets and operations retain their own identities. A holding may contain heterogeneous material and may persist across qualified lot changes. This boundary does not represent all resources in situ and does not assume that all material has accession-style identity in every institution.
+
+The unreviewed card supplement is read-only and supplied leads, not evidence. Its held-material, origin and access themes are supported by SRC-001 to SRC-005. Its implied universal accession form and generic required physical properties are narrowed to applicable profiles. Seed moisture, germination and DNA measures are not mandatory properties for every material. Its community-rights phrasing is replaced by qualified domestic-law, representation and consent questions from SRC-002. Its statement that sequence data is a separate subject is retained with an explicit DSI-governance connection from SRC-008. Its three neighbor IDs were checked against the registry and proposed as optional references; none is a pre-existing approved ledger relationship.
+
+Human resources are excluded by design, not by an unverified general legal claim. Non-plant technical detail, marine-area regimes, current DSI implementation and national access rules remain profile holds. Hazardous or regulated material appears only as classification flags, restrictions and competent-authority references. No operational biological instructions are included.
+
+The six proposed functions create or revise local evidence records. None operates a repository, grants permission, signs terms, transfers material or executes a benefit payment. All eight mandatory service sections state identity, authority, access, revision, retention and bootstrap rules.

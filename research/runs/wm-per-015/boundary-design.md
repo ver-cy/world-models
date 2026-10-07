@@ -1,0 +1,11 @@
+# Frozen boundary design
+
+One persistent assessment record is the entity root. It carries a purpose-bound issuer judgment about a person or party, evidence and revision history. It is neither a person subtype nor a universal trust relationship. Queue sequence is 345. The registry has no legacy alias or existing specification reference and no matching relationship-table rows. Its parent WM-PER-001 is reconciled as an optional candidate subject reference. No runtime inheritance is inferred.
+
+The registry names the person or explicitly authorized identity steward as owner. Preserve that role for subject identity and distinguish it from the authorized assessment custodian, issuer, method custodian and reviewer. Custody cannot create a right to assess, disclose or change another party's identity.
+
+The 2026-10-06 supplement is unreviewed and reports that no new sources were read. Admit its purpose, issuer, evidence and challenge themes only as design leads after source review. Correct its categorical credential contrast: a credential can encode a judgment. Reject its broad no-properties classification: purpose, scale, result, status and uncertainty are nonphysical properties. Reject date-based sole identity. Treat its legal statements as profile questions and conservative local policies, not universal legal conclusions. Do not adopt a platform's ownership of the subject or infer permission from a signed artifact.
+
+All functions are proposed local record operations with authority checks and refusal paths. They cannot compute universal scores, issue credentials, decide eligibility, resolve disputes, send notices or operate external audit, retention or enforcement engines. Numeric outcomes are optional; missing evidence is not adverse evidence. Subject rights and exceptions require qualified profiles. Person, review, transaction, credential and decision masters retain their own lifecycles.
+
+The minimum acceptance design covers namesakes, shared accounts, missing history, correlated reviews, false signed claims, conflicting issuers, out-of-purpose reuse, stale or unavailable status, disputed conclusions and unacknowledged downstream corrections. These are review cases, not implemented tests. Operational bindings, nested schemas, fairness validation and legal applicability remain holds.
