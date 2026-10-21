@@ -179,6 +179,36 @@ WM-AI-007	AI Model Registry Entry	standalone-mm	NAV.INF.AI.REG	1	WM-SFT-004	Depl
 WM-AI-008	AI Safety / Governance Assessment	standalone-mm	NAV.INF.AI.GOV	0	WM-ACT-037	Risk, control, evidence and decision for an AI system
 WM-AI-009	Evaluation Dataset / Benchmark	extension	NAV.INF.AI.DAT	1	WM-DAT-001	AI-specific governed extension of Dataset
 WM-AI-010	AI Incident Report	standalone-mm	NAV.INF.AI.INC	1	WM-AI-001	Regulatory AI incident classification, reporting deadline and remediation lifecycle
+WM-MEM-001	Memory Store	standalone-mm	NAV.INF.MEM.STO	0	WM-DAT-001	Governed store of agent memory with scope, tenancy and retention policy
+WM-MEM-002	Memory Item	standalone-mm	NAV.INF.MEM.ITM	0	WM-KNW-007	Atomic agent-held record with provenance, validity interval, owner and lifecycle status
+WM-MEM-003	Interaction Episode	standalone-mm	NAV.INF.MEM.EPI	1	WM-MEM-002	Episodic memory of what happened in a session and with whom
+WM-MEM-004	Entity Profile Memory	standalone-mm	NAV.INF.MEM.PRF	1	WM-MEM-002	Durable facts an agent has accumulated about a person or entity
+WM-MEM-005	Procedural Memory	standalone-mm	NAV.INF.MEM.PRC	1	WM-KNW-005	Way of acting an agent has learned, as distinct from instructions given to it
+WM-MEM-006	Memory Formation Event	standalone-mm	NAV.INF.MEM.FRM	0	WM-MEM-002	How a memory record came to exist: extraction method, source and confidence
+WM-MEM-007	Memory Recall Event	standalone-mm	NAV.INF.MEM.RCL	1	WM-MEM-002	Query, retrieved records, ranking and what was used in the answer
+WM-MEM-008	Memory Consolidation	standalone-mm	NAV.INF.MEM.CNS	1	WM-MEM-002	Merging duplicates, summarising and retiring records with provenance kept
+WM-MEM-009	Memory Conflict and Precedence Rule	standalone-mm	NAV.INF.MEM.PRE	0	WM-MEM-002	Contradiction between records and the rule that decides which prevails by owner, time and authority
+WM-MEM-010	Memory Retention and Forgetting Policy	standalone-mm	NAV.INF.MEM.RET	1	WM-XCT-035	Decay, lifetime and erasure rules for agent memory
+WM-MEM-011	Memory Scope and Sharing Grant	standalone-mm	NAV.INF.MEM.SHR	0	WM-XCT-002	Who may read and write which memory, including memory shared across agents
+WM-MEM-012	Memory Portability Package	standalone-mm	NAV.INF.MEM.PKG	1	WM-MEM-001	Export and import bundle of agent memory with hashes and signatures
+WM-MEM-013	Context Assembly	standalone-mm	NAV.INF.MEM.CTX	0	WM-AI-004	What was placed in a model context, under which budget and from which sources
+WM-MEM-014	Retrieval Index	standalone-mm	NAV.INF.MEM.IDX	1	WM-DAT-001	Index over a corpus with chunking, embedding model version and refresh
+WM-MEM-015	Retrieval Passage	standalone-mm	NAV.INF.MEM.PSG	2	WM-MEM-014	Unit of retrieval with lineage to its source document
+WM-MEM-016	Answer Grounding	standalone-mm	NAV.INF.MEM.GRD	1	WM-XCT-028	Link from a statement in a generated answer to the source passage that supports it
+WM-MEM-017	Context Policy	standalone-mm	NAV.INF.MEM.POL	0	WM-KNW-012	Rules that override ordinary memory records at every recall
+WM-MEM-018	Memory Trust Assessment	standalone-mm	NAV.INF.MEM.TRS	1	WM-XCT-026	Trust level of a memory record and of its source
+WM-MEM-019	Memory Poisoning Incident	standalone-mm	NAV.INF.MEM.POI	1	WM-AI-010	Case of poisoned agent memory or context, its detection and remediation
+WM-MEM-020	Memory Quarantine and Redaction	standalone-mm	NAV.INF.MEM.QRT	1	WM-MEM-002	Records held back at write time for personal data, injected instructions or review
+WM-DAT-013	Metric Definition	standalone-mm	NAV.INF.DAT.MET	1	WM-DAT-001	Formula, grain, filters and owner of a business metric
+WM-DAT-014	Dimension and Hierarchy	standalone-mm	NAV.INF.DAT.DIM	1	WM-DAT-001	Analytical dimensions and their hierarchies for slicing measures
+WM-DAT-015	Semantic Model	standalone-mm	NAV.INF.DAT.SEM	1	WM-DAT-004	Business meaning of a dataset: entities, relationships, metrics and dimensions
+WM-AI-011	Evaluation Harness and Scorer	standalone-mm	NAV.INF.AI.HRN	1	WM-AI-003	Versioned scoring procedure for evaluations, including model-based judges
+WM-AI-012	Benchmark Result	standalone-mm	NAV.INF.AI.RES	1	WM-AI-003	Reported benchmark score with reproduction data and independent verification status
+WM-AI-013	Ablation Study	standalone-mm	NAV.INF.AI.ABL	2	WM-AI-003	Same corpus with and without a factor, scored by one scorer, to measure its effect
+WM-AI-014	Ground-truth Label Set	standalone-mm	NAV.INF.AI.GTL	2	WM-AI-009	Answer key of a benchmark with its audit trail
+WM-AI-015	Agent Delegation Mandate	standalone-mm	NAV.INF.AI.MND	0	WM-AI-002	What an agent is entrusted with, on whose behalf, within which limits and until when
+WM-AI-016	Agent Handoff Message	standalone-mm	NAV.INF.AI.HND	1	WM-AI-004	Transfer of a task or context between agents
+WM-AI-017	Tool Description	standalone-mm	NAV.INF.AI.TOL	0	WM-AI-005	Description of a tool for agents: interface schema, permissions and risks
 WM-VRT-007	3D Scene / Environment	standalone-mm	NAV.INF.VRT.3D	2	WM-VRT-002	Spatial scene and interactive object graph
 WM-VRT-008	Virtual Persona / Avatar	standalone-mm	NAV.INF.VRT.AVT	2	WM-PER-003	Representation and control distinct from natural person
 WM-VRT-009	Virtual Economy	standalone-mm	NAV.INF.VRT.ECO	2	WM-VRT-002	Rules, assets and transactions inside a virtual world
